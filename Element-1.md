@@ -20,6 +20,9 @@ Hier mijn snelle schets van de interactie en feedback/forward die je de gebruike
 
 Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
+![image](https://user-images.githubusercontent.com/112856590/207021354-19e3bb3c-3d29-4268-ba71-0c0090b7593e.png)
+
+
 **Bouwen**
 
 Implementeer de interactie door /assets/script/main.js en /assets/style/style.css aan te vullen met jouw code. N.B.: Denk telkens na over nieuwe .class en variabelen namen zodat je eerder gemaakte code niet breekt!
