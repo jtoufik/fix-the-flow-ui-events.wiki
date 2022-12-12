@@ -2,18 +2,14 @@
 
 Ik heb onderzocht welke interactie ik ga maken en hoe ik dat ga doen.
 
-**Aanpak**
-
-De interactie die ik wil maken is een "Rotate" interactie.
+Aanpak: De interactie die ik wil maken is een "Rotate" interactie.
 
 
 **Ontwerpen**
 
 Hier is mijn onderzoek hoe ik de interactie ga maken met CSS en Javascript. 
 
-**Aanpak**
-
-Hier mijn snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
+Aanpak: Hier mijn snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
 
 ![image](https://user-images.githubusercontent.com/112856590/207019811-4df7380e-9362-47c6-895a-9616efb8d615.png)
 
@@ -27,7 +23,7 @@ Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
 Hier mijn eerste interactie die ik ga bouwen.
 
-**Aanpak**
+Aanpak:
 
 In HTML
 Heb ik een tijdelijke class gemaakt die de interactie goed beschrijft (class= "rotate");
