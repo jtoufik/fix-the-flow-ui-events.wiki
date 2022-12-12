@@ -26,7 +26,7 @@ Hier mijn eerste interactie die ik ga bouwen.
 Aanpak:
 
 In HTML
-Heb ik een tijdelijke class gemaakt die de interactie goed beschrijft (class= "rotate");
+Heb ik een tijdelijke class gemaakt die de interactie goed beschrijft (class= "scale");
 
 Hier mijn CSS regels om de interactie werkend te maken;
 
