@@ -2,7 +2,7 @@
 
 Ik heb onderzocht welke interactie ik ga maken en hoe ik dat ga doen.
 
-Aanpak: De interactie die ik wil maken is een "Rotate" interactie.
+Aanpak: De interactie die ik wil maken is een "Scale" interactie.
 
 
 ## **Ontwerpen**
@@ -11,12 +11,12 @@ Hier is mijn onderzoek hoe ik de interactie ga maken met CSS en Javascript.
 
 Aanpak: Hier mijn snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
 
-![image](https://user-images.githubusercontent.com/112856590/207019811-4df7380e-9362-47c6-895a-9616efb8d615.png)
+![image](https://user-images.githubusercontent.com/112856590/207032631-fb44eb2a-2b8a-476f-8ed9-f45c7c4a9eac.png)
 
 
 Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
-![image](https://user-images.githubusercontent.com/112856590/207021354-19e3bb3c-3d29-4268-ba71-0c0090b7593e.png)
+![image](https://user-images.githubusercontent.com/112856590/207032731-d869b258-04ee-4950-9bc1-0129aaed99cd.png)
 
 
 ## **Bouwen**
