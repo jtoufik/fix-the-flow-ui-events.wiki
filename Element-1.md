@@ -1,20 +1,23 @@
 **Analyseren**
 
-Je onderzoekt kort welke interactie je nu gaat maken en denkt alvast na over hoe je dat zou kunnen doen.
+Ik heb onderzocht welke interactie ik ga maken en hoe ik dat ga doen.
 
 **Aanpak**
 
-(Eerste keer) Fork deze repository naar jouw eigen GitHub account;
-Bedenk een interactie die aan de beurt is;
-Bepaal de stappen die je neemt bij ontwerpen, bouwen, integreren en testen. Gebruik onderstaande bronnen om grip te krijgen op wat je aan het doen bent.
+De interactie die ik wil maken is een "Rotate" interactie.
+
 
 **Ontwerpen**
 
-Onderzoek hoe je de interactie zou kunnen maken met CSS en Javascript. Als je helemaal zonder ideeën zit kunnen onderstaande bronnen helpen.
+Hier is mijn onderzoek hoe ik de interactie ga maken met CSS en Javascript. 
 
 **Aanpak**
 
-Maak eerst een snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
+Hier mijn snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
+
+![image](https://user-images.githubusercontent.com/112856590/207019811-4df7380e-9362-47c6-895a-9616efb8d615.png)
+
+
 Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
 **Bouwen**
