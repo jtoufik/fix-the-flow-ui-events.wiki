@@ -25,14 +25,35 @@ Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
 **Bouwen**
 
-Implementeer de interactie door /assets/script/main.js en /assets/style/style.css aan te vullen met jouw code. N.B.: Denk telkens na over nieuwe .class en variabelen namen zodat je eerder gemaakte code niet breekt!
+Hier mijn eerste interactie die ik ga bouwen.
 
 **Aanpak**
 
-In HTML & CSS
-Voeg tijdelijk een nieuwe class die de interactie goed beschrijft (bijvoorbeeld bibberen) toe aan een HTML element;
-Schrijf in CSS de regels om de interactie werkend te maken;
-Haal de tijdelijke class weer weg uit de HTML.
+In HTML
+Heb ik een tijdelijke class gemaakt die de interactie goed beschrijft (class= "rotate");
+
+Hier mijn CSS regels om de interactie werkend te maken;
+
+``@keyframes rotate {
+
+  30% {
+    transform: scale(1.1) translateY(-1rem) rotate(40deg);
+  }
+
+  50% {
+    transform: scale(1, 1) translateY(-0.5rem) rotate(-40deg);
+  }
+
+  64% {
+    transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+
+}
+``
+
 
 In Javascript
 Bedenk een naam die nog niet in gebruik is en declareer die met let;
