@@ -34,25 +34,7 @@ Heb ik een tijdelijke class gemaakt die de interactie goed beschrijft (class= "r
 
 Hier mijn CSS regels om de interactie werkend te maken;
 
-``@keyframes rotate {
-
-  30% {
-    transform: scale(1.1) translateY(-1rem) rotate(40deg);
-  }
-
-  50% {
-    transform: scale(1, 1) translateY(-0.5rem) rotate(-40deg);
-  }
-
-  64% {
-    transform: scale(1, 1) translateY(0);
-  }
-  100% {
-    transform: scale(1, 1) translateY(0);
-  }
-
-}
-``
+![image](https://user-images.githubusercontent.com/112856590/207026395-25f4308f-7cf4-4cf1-8f8f-12a77f6329a2.png)
 
 
 In Javascript
