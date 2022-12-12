@@ -53,4 +53,5 @@ Ik heb het implementeren van deze layout aangepakt, door middel eerst een schets
 
 Heb getest in mijn browser of mijn versie ook via GitHub pages werkt en dat gaat goed.
 
+![image](https://user-images.githubusercontent.com/112856590/207030405-96fba1ef-7108-45c2-9453-49858e7a2d7d.png)
 
