@@ -38,26 +38,23 @@ Hier mijn CSS regels om de interactie werkend te maken;
 
 
 In Javascript
-Bedenk een naam die nog niet in gebruik is en declareer die met let;
-Selecteer met .js het juiste element uit de DOM met behulp van document.querySelector();
-Gebruik in .js naam.addEventListener() om een event aan een element te koppelen;
-Gebruik in .js naam.classList.toggle() om een andere class aan een element toe te voegen.
+
+Hier heb ik een naam bedacht die nog niet in gebruik is:
+
+![image](https://user-images.githubusercontent.com/112856590/207026843-9be65c59-ad58-455f-a958-f2b5cf9d743d.png)
+
 
 **Integreren**
 
-Voer een commit uit op jouw GitHub met de interactie die je zojuist geïmplementeerd hebt. Op deze manier kan je altijd terug naar een versie waarvan je weet dat alles in orde was.
+Hier heb ik mijn commit uitgevoerd op mijn GitHub met de interactie die ik heb geïmplementeerd. 
 
-Aanpak
-Voer in GitHub een commit message in, gebruik de naam van de interactie die je zojuist geïmplementeerd hebt;
-Verstuur de commit naar GitHub door te pushen;
-Beschrijf in de wiki hoe je het implementeren van deze layout hebt aangepakt (bijvoorbeeld: ik heb met). Beschrijf ook wat er heel goed ging en wat lastig was; Neem in je wiki een direct linkje naar de betreffende layout op.
+![image](https://user-images.githubusercontent.com/112856590/207027435-d5abfa19-061a-48bc-bce9-53752ca32a3f.png)
+
+Ik heb het implementeren van deze layout aangepakt, door middel eerst een schets te maken en bedenken wat voor interactie ik wil, vervolgens als hulp steun met ik met @keyframes in CSS de interactie uitgewerkt en gekoppeld met Javascript doormiddel [ addEventListener("click") ]. Dit ging in 1 keer goed.
+
 
 **Testen**
 
-Test in een browser of de versie die je net online gezet hebt ook via GitHub pages werkt.
+Heb getest in mijn browser of mijn versie ook via GitHub pages werkt en dat gaat goed.
 
-Aanpak
-Open jouw repository via de directe link;
-Check of alles werkt;
-Vergelijk jouw implementatie even met een klasgenoot;
-Schrijf heel kort op wat je opviel bij het testen.
+
