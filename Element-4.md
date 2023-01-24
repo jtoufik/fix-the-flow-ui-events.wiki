@@ -42,13 +42,9 @@ Hier heb ik een naam bedacht die nog niet in gebruik is:
 
 Hier heb ik mijn commit uitgevoerd op mijn GitHub met de interactie die ik heb geïmplementeerd. 
 
-![image](https://user-images.githubusercontent.com/112856590/207027435-d5abfa19-061a-48bc-bce9-53752ca32a3f.png)
-
 Ik heb het implementeren van deze layout aangepakt, door middel eerst een schets te maken en bedenken wat voor interactie ik wil, vervolgens als hulp steun met ik met @keyframes in CSS de interactie uitgewerkt en gekoppeld met Javascript doormiddel [ addEventListener("click") ]. Dit ging in 1 keer goed.
 
 
 ## **Testen**
 
 Heb getest in mijn browser of mijn versie ook via GitHub pages werkt en dat gaat goed.
-
-![image](https://user-images.githubusercontent.com/112856590/214267738-6fce5e3a-a542-4ad0-80a4-d1c4d35bea61.png)
