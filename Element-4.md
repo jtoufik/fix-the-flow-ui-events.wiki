@@ -2,7 +2,7 @@
 
 Ik heb onderzocht welke interactie ik ga maken en hoe ik dat ga doen.
 
-Aanpak: De interactie die ik wil maken is een "Rotate" interactie.
+Aanpak: De interactie die ik wil maken is een "flip" interactie.
 
 
 ## **Ontwerpen**
@@ -11,13 +11,13 @@ Hier is mijn onderzoek hoe ik de interactie ga maken met CSS en Javascript.
 
 Aanpak: Hier mijn snelle schets van de interactie en feedback/forward die je de gebruiker wilt geven;
 
-![image](https://user-images.githubusercontent.com/112856590/207019811-4df7380e-9362-47c6-895a-9616efb8d615.png)
+![image](https://user-images.githubusercontent.com/112856590/214266888-c67be7d5-696a-4e11-aa73-34808130b21b.png)
+
 
 
 Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 
-![image](https://user-images.githubusercontent.com/112856590/207021354-19e3bb3c-3d29-4268-ba71-0c0090b7593e.png)
-
+![image](https://user-images.githubusercontent.com/112856590/214266899-13da2056-7cf1-4cd0-8d3e-748b4cddb638.png)
 
 ## **Bouwen**
 
@@ -30,15 +30,13 @@ Heb ik een tijdelijke class gemaakt die de interactie goed beschrijft (class= "r
 
 Hier mijn CSS regels om de interactie werkend te maken;
 
-![image](https://user-images.githubusercontent.com/112856590/207026395-25f4308f-7cf4-4cf1-8f8f-12a77f6329a2.png)
-
+![image](https://user-images.githubusercontent.com/112856590/214267219-8da43870-f686-45ec-9b88-573dffd25099.png)
 
 In Javascript
 
 Hier heb ik een naam bedacht die nog niet in gebruik is:
 
-![image](https://user-images.githubusercontent.com/112856590/207026843-9be65c59-ad58-455f-a958-f2b5cf9d743d.png)
-
+![image](https://user-images.githubusercontent.com/112856590/214267379-785cfa7c-15d1-41d3-b67d-8a9831e1b7f2.png)
 
 ## **Integreren**
 
@@ -53,4 +51,4 @@ Ik heb het implementeren van deze layout aangepakt, door middel eerst een schets
 
 Heb getest in mijn browser of mijn versie ook via GitHub pages werkt en dat gaat goed.
 
-![image](https://user-images.githubusercontent.com/112856590/207030405-96fba1ef-7108-45c2-9453-49858e7a2d7d.png)
+![image](https://user-images.githubusercontent.com/112856590/214267738-6fce5e3a-a542-4ad0-80a4-d1c4d35bea61.png)
